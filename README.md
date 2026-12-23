@@ -40,6 +40,17 @@ Most agent tokens are wasted, not spent: re-reading files, dumping whole logs, r
 | [error-recovery](skills/error-recovery/SKILL.md) | Diagnose once, fix root cause, no retry loops |
 | [output-control](skills/output-control/SKILL.md) | Answer length matched to need; result first |
 
+| [parallel-execution](skills/parallel-execution/SKILL.md) | Batch independent calls; one round-trip |
+| [prompt-caching](skills/prompt-caching/SKILL.md) | Stable prefix, volatile tail; cache hits |
+| [subagent-orchestration](skills/subagent-orchestration/SKILL.md) | Delegate cleanly, keep main context small |
+| [verification-first](skills/verification-first/SKILL.md) | Evidence before "done" |
+| [browser-efficiency](skills/browser-efficiency/SKILL.md) | Browser last, steps minimal |
+| [data-extraction](skills/data-extraction/SKILL.md) | Schema-first structured extraction |
+| [security-awareness](skills/security-awareness/SKILL.md) | Secrets safe, minimum sharing |
+| [multilingual-hinglish](skills/multilingual-hinglish/SKILL.md) | Mirror user language/register |
+
+Plus [templates/](templates/task-brief.md) and [before/after examples](examples/before-after.md).
+
 ## How to use
 
 Copy any `skills/<name>/SKILL.md` into your agent's skill folder, or paste it into system instructions. Load a skill **only when its trigger matches** — that itself is rule #1.
