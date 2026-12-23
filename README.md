@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge"/>
 <img src="https://img.shields.io/github/stars/arpitsingh404/muse-skills?style=for-the-badge&color=FF2D87"/>
 <img src="https://img.shields.io/github/last-commit/arpitsingh404/muse-skills?style=for-the-badge&color=22D3EE"/>
-<img src="https://img.shields.io/badge/Skills-26-FF2D87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Skills-40-FF2D87?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Token_Savings-90%25%2B-22C55E?style=for-the-badge"/>
 </p>
 
@@ -61,6 +61,25 @@ Most agent tokens are wasted, not spent: re-reading files, dumping whole logs, r
 | [api-efficiency](skills/api-efficiency/SKILL.md) | Batch, paginate, filter server-side; one call, exact fields. |
 | [file-system-mastery](skills/file-system-mastery/SKILL.md) | Find files by name/metadata first; read slices, never trees. |
 | [decision-frameworks](skills/decision-frameworks/SKILL.md) | Decide fast with reversible-first, evidence-weighted choices. |
+
+## Advanced pack v0.4
+
+| Skill | Saves tokens by |
+|---|---|
+| [reasoning-patterns](skills/reasoning-patterns/SKILL.md) | Cheapest reasoning shape per problem; hypotheses tested, not defended |
+| [planning-horizon](skills/planning-horizon/SKILL.md) | Detail near, outline far; replan only on evidence |
+| [risk-assessment](skills/risk-assessment/SKILL.md) | Likelihood x impact; mitigate top risk, accept rest consciously |
+| [quality-gates](skills/quality-gates/SKILL.md) | Acceptance checks defined before building |
+| [documentation](skills/documentation/SKILL.md) | Docs for the reader's task; example first |
+| [testing-strategy](skills/testing-strategy/SKILL.md) | Cheapest test level that catches the failure |
+| [debugging](skills/debugging/SKILL.md) | Reproduce, isolate, hypothesize, verify — once each |
+| [performance](skills/performance/SKILL.md) | Measure, fix hot spot, measure again |
+| [refactoring](skills/refactoring/SKILL.md) | Structure change, behavior unchanged, small steps |
+| [git-workflow](skills/git-workflow/SKILL.md) | Small commits, why-messages, clean merges |
+| [communication](skills/communication/SKILL.md) | Result first, evidence second, detail on demand |
+| [negotiation](skills/negotiation/SKILL.md) | Trade, don't concede; solve their constraint |
+| [learning-acceleration](skills/learning-acceleration/SKILL.md) | Small real tasks with feedback, not content binge |
+| [creativity](skills/creativity/SKILL.md) | Generate wide, select hard, prototype cheap |
 
 Scripts: `scripts/token-counter.py`, `scripts/skill-linter.py` · Docs: [architecture](docs/architecture.md), [benchmarks](docs/benchmarks.md)
 
