@@ -13,6 +13,8 @@
 <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge"/>
 <img src="https://img.shields.io/github/stars/arpitsingh404/muse-skills?style=for-the-badge&color=FF2D87"/>
 <img src="https://img.shields.io/github/last-commit/arpitsingh404/muse-skills?style=for-the-badge&color=22D3EE"/>
+<img src="https://img.shields.io/badge/Skills-26-FF2D87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Token_Savings-90%25%2B-22C55E?style=for-the-badge"/>
 </p>
 
 [Website](https://insafelabs.in) · [GitHub](https://github.com/arpitsingh404) · [LinkedIn](https://www.linkedin.com/in/arpit-singh-168a7b2a1) · [Email](mailto:arpitsingh404@proton.me)
@@ -48,6 +50,21 @@ Most agent tokens are wasted, not spent: re-reading files, dumping whole logs, r
 | [data-extraction](skills/data-extraction/SKILL.md) | Schema-first structured extraction |
 | [security-awareness](skills/security-awareness/SKILL.md) | Secrets safe, minimum sharing |
 | [multilingual-hinglish](skills/multilingual-hinglish/SKILL.md) | Mirror user language/register |
+
+## Advanced pack (v0.3)
+
+| Skill | Saves tokens by |
+|---|---|
+| [self-improvement](skills/self-improvement/SKILL.md) | Learn from every task; turn mistakes into rules, not repeats. |
+| [cost-aware-planning](skills/cost-aware-planning/SKILL.md) | Pick the cheapest plan that still meets quality; estimate tokens before spending. |
+| [knowledge-graph](skills/knowledge-graph/SKILL.md) | Store facts as linked nodes, not prose dumps; recall by relation. |
+| [incremental-learning](skills/incremental-learning/SKILL.md) | Learn in small verified deltas; never relearn the whole topic. |
+| [failure-patterns](skills/failure-patterns/SKILL.md) | Recognize known failure shapes early; stop loops before they burn tokens. |
+| [api-efficiency](skills/api-efficiency/SKILL.md) | Batch, paginate, filter server-side; one call, exact fields. |
+| [file-system-mastery](skills/file-system-mastery/SKILL.md) | Find files by name/metadata first; read slices, never trees. |
+| [decision-frameworks](skills/decision-frameworks/SKILL.md) | Decide fast with reversible-first, evidence-weighted choices. |
+
+Scripts: `scripts/token-counter.py`, `scripts/skill-linter.py` · Docs: [architecture](docs/architecture.md), [benchmarks](docs/benchmarks.md)
 
 Plus [templates/](templates/task-brief.md) and [before/after examples](examples/before-after.md).
 
