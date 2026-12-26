@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 — v0.5 Free AI film pack
+- +13 skills (53 total): wan-video, hyperframes, manim-animation, blender-mcp, threejs-3d, comfyui-workflows, ffmpeg-video, moviepy-editing, losslesscut, whisperx-subtitles, fish-speech-tts, chatterbox-tts, audiocraft-music
+- docs/film-pipeline.md — shot se edit tak ka poora pipeline
+
 ## 2026-12-24 — v0.4 Advanced pack
 - +14 skills (40 total): reasoning-patterns, planning-horizon, risk-assessment, quality-gates, documentation, testing-strategy, debugging, performance, refactoring, git-workflow, communication, negotiation, learning-acceleration, creativity
 

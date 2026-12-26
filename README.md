@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge"/>
 <img src="https://img.shields.io/github/stars/arpitsingh404/muse-skills?style=for-the-badge&color=FF2D87"/>
 <img src="https://img.shields.io/github/last-commit/arpitsingh404/muse-skills?style=for-the-badge&color=22D3EE"/>
-<img src="https://img.shields.io/badge/Skills-40-FF2D87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Skills-53-FF2D87?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Token_Savings-90%25%2B-22C55E?style=for-the-badge"/>
 </p>
 
@@ -82,6 +82,26 @@ Most agent tokens are wasted, not spent: re-reading files, dumping whole logs, r
 | [creativity](skills/creativity/SKILL.md) | Generate wide, select hard, prototype cheap |
 
 Scripts: `scripts/token-counter.py`, `scripts/skill-linter.py` · Docs: [architecture](docs/architecture.md), [benchmarks](docs/benchmarks.md)
+
+## Free AI film pack v0.5 (13 tools)
+
+Horror/AI film banane ka poora free/open-source stack — shot generation se captions aur edit tak. Poora pipeline: [docs/film-pipeline.md](docs/film-pipeline.md)
+
+| Skill | Kaam |
+|---|---|
+| [wan-video](skills/wan-video/SKILL.md) | Photo/text se AI video clips: shot-by-shot generate, phir edit me jodo. |
+| [hyperframes](skills/hyperframes/SKILL.md) | HTML/CSS likho, deterministic MP4 render karo — motion graphics bina editor ke. |
+| [manim-animation](skills/manim-animation/SKILL.md) | Concept/math/diagram animation Python code se, frame-perfect. |
+| [blender-mcp](skills/blender-mcp/SKILL.md) | Prompt se 3D scene: modelling, light, camera — Blender ko agent chalata hai. |
+| [threejs-3d](skills/threejs-3d/SKILL.md) | Browser me real-time 3D — scene code se, render farm bina. |
+| [comfyui-workflows](skills/comfyui-workflows/SKILL.md) | Node-graph se saare AI image/video workflows ek jagah control karo. |
+| [ffmpeg-video](skills/ffmpeg-video/SKILL.md) | Video ka Swiss-army: cut, join, resize, caption burn, audio mix — ek command me. |
+| [moviepy-editing](skills/moviepy-editing/SKILL.md) | Python se video edit: clips, transitions, text, music — code me timeline. |
+| [losslesscut](skills/losslesscut/SKILL.md) | Bina quality loss trim/cut — re-encode hi nahi hota. |
+| [whisperx-subtitles](skills/whisperx-subtitles/SKILL.md) | Word-level subtitle timing + speaker pehchan, auto captions ke liye. |
+| [fish-speech-tts](skills/fish-speech-tts/SKILL.md) | Realistic AI voice, expression/pause control ke saath. |
+| [chatterbox-tts](skills/chatterbox-tts/SKILL.md) | Expressive TTS, emotion exaggeration control ke saath. |
+| [audiocraft-music](skills/audiocraft-music/SKILL.md) | Prompt se background music/sound — suspense BGM bina copyright tension. |
 
 Plus [templates/](templates/task-brief.md) and [before/after examples](examples/before-after.md).
 
