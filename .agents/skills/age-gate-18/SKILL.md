@@ -1,6 +1,9 @@
 ---
 name: age-gate-18
-description: Age verification and 18+ consent gate — verify phone/SIM via OTP, show a Continue 18+ button, block underage users, log consent, and enforce adult-content safety rules.
+description: Age verification and 18+ consent gate — verify phone/SIM via OTP, show a Continue 18+ button, block underage users, log consent, and enforce adult-content safety rules. Use when the user asks for 18+ age verification, mobile/SIM OTP verification, a Continue 18+ gate, age-restricted access, or adult-content consent checks.
+metadata:
+  short-description: 18+ SIM/OTP age verification and Continue 18+ consent gate
+argument-hint: "[verify|continue|status]"
 ---
 
 # Age Gate 18+
