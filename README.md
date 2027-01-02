@@ -1,5 +1,11 @@
 <div align="center">
 
+![Muse Skills](assets/banner.svg)
+
+</div>
+
+<div align="center">
+
 # Muse Skills
 
 ### Advanced token-efficient skills for AI agents
